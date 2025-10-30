@@ -1,0 +1,384 @@
+/* GLOBAL STYLES */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('images/clawmachine_blurred.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+    color: #212121;
+}
+
+/*----------------------------------------------------------*/
+/* NAVIGATION BAR */
+nav {
+    background-color: #2196F3;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sandwich-icon-area {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 1.2rem;
+}
+
+.sandwich-icon-area p {
+    margin: 0;
+    cursor: pointer;
+}
+
+/*----------------------------------------------------------*/
+/* OVERLAY (Curtain Menu) */
+.overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: rgba(0, 20, 40, 0.95);
+    overflow-x: hidden;
+    transition: width 0.5s ease;
+    z-index: 1000;
+}
+
+.overlay-content {
+    position: absolute;
+    top: 25%;
+    right: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.overlay-content a {
+    padding: 10px;
+    display: block;
+    font-size: 1.5rem;
+    color: #E0F7FA;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.overlay-content a:hover {
+    color: #00BCD4;
+}
+
+.close-icon {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2.5rem;
+    color: white;
+    cursor: pointer;
+}
+
+/* CONTACT US CONTENT */
+.contact-container {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  
+  .contact-box {
+    background-color: #E3F2FD; /* Light blue */
+    color: #0D47A1; /* Dark blue text */
+    border: 2px solid #00BCD4;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  .map-box {
+    margin-top: 2rem;
+    width: 90%;
+    height: 50vh;
+    border: 2px solid #00BCD4;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+/*----------------------------------------------------------*/
+/* MAIN CONTENT AREA */
+.content-box {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info-box {
+    position: relative;
+    background-color: #E3F2FD; /* Light Blue */
+    border: 3px solid #00BCD4; /* Cyan border */
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 1rem 0;
+    width: 80%;
+    max-width: 700px;
+    color: #0D47A1; /* Dark Blue text */
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.speakButton {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #BBDEFB;
+    border: none;
+    border-radius: 50%;
+    padding: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #0D47A1;
+    transition: all 0.2s ease-in-out;
+}
+
+.speakButton:hover {
+    background: #00BCD4;
+    color: white;
+    transform: scale(1.1);
+}
+
+
+.cta-button {
+    margin-top: 1rem;
+    background-color: #00BCD4;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.cta-button:hover {
+    background-color: #2196F3;
+}
+
+.details-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem;
+    min-height: 90vh;
+}
+
+.machine-detail-box {
+    background-color: #E3F2FD;
+    border: 3px solid #00BCD4;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    color: #0D47A1;
+    margin: 1rem 0;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.machine-name {
+    background-color: #7C4DFF;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.machine-image-container {
+    width: 100%;
+    min-height: 200px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+}
+
+.machine-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.machine-image-area {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+  }
+  
+  .machine-image-area img {
+    width: 100%;          /* scale to container width */
+    max-width: 700px;     /* consistent max width */
+    height: 400px;        /* fixed height for all */
+    object-fit: cover;    /* crop edges to fill box neatly */
+    border-radius: 8px;
+    background: #eef4fb;  /* subtle background if image doesn’t fill */
+  }  
+
+/*----------------------------------------------------------*/
+/* STATUS & DETAILS */
+.rigged-status {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.rigged-status h2 {
+    margin: 0.5rem 0;
+    font-size: 1.5rem;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+
+.status-rigged {
+    background-color: #f44336;
+    color: white;
+}
+
+.status-not-rigged {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.brief-details {
+    text-align: center;
+    line-height: 1.6;
+    margin: 1rem 0;
+}
+
+.verdict-details {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.verdict-details h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #0D47A1;
+}
+
+/*----------------------------------------------------------*/
+/* BUTTON */
+.cta-button {
+    margin-top: 1rem;
+    background-color: #00BCD4;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #2196F3;
+}
+
+/*----------------------------------------------------------*/
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 425px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 1rem;
+    }
+
+    .sandwich-icon-area {
+        flex-direction: row;
+        justify-content: space-between;
+        font-size: 1rem;
+    }
+
+    .machine-detail-box {
+        width: 95%;
+        padding: 1rem;
+    }
+
+    .machine-image-container {
+        height: 250px;
+        font-size: 1rem;
+    }
+
+    .cta-button {
+        width: 100%;
+        padding: 0.7rem;
+    }
+
+    .overlay-content a {
+        font-size: 1.2rem;
+        padding: 8px;
+    }
+}
+
+@media screen and (min-width: 426px) and (max-width: 768px) {
+    .machine-detail-box {
+        width: 80%;
+        padding: 2rem;
+    }
+
+    .machine-image-container {
+        height: 300px;
+    }
+
+    .cta-button {
+        width: 80%;
+        font-size: 1rem;
+    }
+
+    .overlay-content a {
+        font-size: 1.4rem;
+    }
+}
+
+@media screen and (min-width: 769px) {
+    .machine-detail-box {
+        width: 50%;
+        max-width: 700px;
+    }
+
+    .machine-image-container {
+        height: 350px;
+        font-size: 1.5rem;
+    }
+
+    .cta-button {
+        width: auto;
+        padding: 0.8rem 1.5rem;
+    }
+
+    .overlay-content a {
+        font-size: 1.5rem;
+    }
+}

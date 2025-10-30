@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - To Rig or Not to Rig</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="javascript.js"></script>
+</head>
+
+<body>
+    <!-- Navigation Section -->
+    <nav>
+        <div class="sandwich-icon-area">
+            <p>To Rig or Not to Rig</p>
+            <p onclick="openNav()">&#9776;</p>
+        </div>
+    </nav>
+
+    <!-- Curtain Dropdown Menu -->
+    <div id="myNav" class="overlay">
+        <p class="close-icon" onclick="closeNav()">&times;</p>
+        <div class="overlay-content">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="machine-catalogue.html">Machine Catalogue</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="content-box">
+        <div class="info-box">
+            <button class="speakButton" onclick="speakText(this)">&#128264;</button>
+            <h2>About Us</h2>
+            <p>Welcome to To Rig or Not to Rig, the ultimate claw machine truth-teller. We're on a mission to answer the question every player asks: Is this thing actually winnable—or just a flashy trap?
+            What We Do We investigate claw machines across arcades, malls, apps, and online platforms. Our team tests grip strength, payout settings, and win rates to determine whether each machine is skill-based,
+            luck-based, or downright rigged.</p>
+        </div>
+
+        <div class="info-box">
+            <button class="speakButton" onclick="speakText(this)">&#128264;</button> <!--I Specifically added '(this)' at the end of my text to speech code line so it speaks out the emoji name as a test to make sure you know that the function is working.-->
+            <h2>Our Mission</h2>
+            <p>Our Mission is to educate the visitor of this website as to whether certain claw machines are rigged or not rigged so that way you dont have to waste your money and your just as valuable time on some
+            tourist trap machine that steals your money and your nerves away from you.
+            </p>
+        </div>
+    </main>
+
+    <script>
+        function speakText(button) {
+            // Find the closest info-box and get its text
+            const box = button.closest('.info-box');
+            const getText = box.textContent;
+
+            const utterance = new SpeechSynthesisUtterance(getText);
+            utterance.lang = 'en-NZ';
+            utterance.pitch = 1;
+            utterance.rate = 1;
+            utterance.volume = 1;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>

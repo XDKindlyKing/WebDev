@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Details | To Rig or Not to Rig</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="javascript.js"></script>
+    <script defer src="machine-details.js"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="sandwich-icon-area">
+            <p>To Rig or Not to Rig</p>
+            <p onclick="openNav()">&#9776;</p>
+        </div>
+    </nav>
+
+    <!-- Curtain Menu -->
+    <div id="myNav" class="overlay">
+        <p class="close-icon" onclick="closeNav()">&times;</p>
+        <div class="overlay-content">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="machine-catalogue.html">Machine Catalogue</a>
+        </div>
+    </div>
+
+    <!-- Machine Details -->
+    <main class="details-container">
+        <div id="machineDetails" class="machine-detail-box">
+            <h2>Loading...</h2>
+            <p>Please wait while we fetch machine details.</p>
+
+            <div class="machine-gallery" aria-hidden="true" style="display:none;">
+                <img src="images/shining_crane.jpg" class="machine-image" alt="Machine view 1">
+                <img src="images/e-claw.jpg" class="machine-image" alt="Machine view 2">
+                <img src="images/SegaUFOCatcher.png" class="machine-image" alt="Machine view 3">
+                <img src="images/skill-claw.jpg" class="machine-image" alt="Machine view 4">
+                <img src="images/GT4305.jpg" class="machine-image" alt="Machine view 5">
+            </div>
+
+        </div>
+        <a href="machine-catalogue.html" class="cta-button">← Back to Catalogue</a>
+    </main>
+</body>
+</html>

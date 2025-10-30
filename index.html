@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Rig or Not to Rig</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js"></script>
+</head>
+
+<body>
+    <!-- Navigation Section -->
+    <nav>
+        <div class="sandwich-icon-area">
+            <p>To Rig or Not to Rig</p>
+            <p onclick="openNav()">&#9776;</p>
+        </div>
+    </nav>
+
+    <!-- Curtain Dropdown Menu -->
+    <div id="myNav" class="overlay">
+        <p class="close-icon" onclick="closeNav()">&times;</p>
+        <div class="overlay-content">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About Us</a>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="machine-catalogue.html">Machine Catalogue</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="content-box">
+        <div class="info-box">
+            <h2>TO RIG OR NOT TO RIG</h2>
+            <h3>That is the question...</h3>
+            <button class="speakButton" onclick="speakText(this)">&#128264;</button> <!--I Specifically added '(this)' at the end of my text to speech code line so it speaks out the emoji name as a test to make sure you know that the function is working.-->
+            <p id="text">Welcome to my Website where i will show you, yes you. Specific types of Claw machines and tell you whether or not they are Rigged.</p>
+            <button class="cta-button">Machine Catalogue</button>
+        </div>
+
+        <script>
+            function speakText(button) {
+                // Find the closest info-box and get its text
+                const box = button.closest('.info-box');
+                const getText = box.textContent;
+
+                const utterance = new SpeechSynthesisUtterance(getText);
+                utterance.lang = 'en-NZ';
+                utterance.pitch = 1;
+                utterance.rate = 1;
+                utterance.volume = 1;
+                speechSynthesis.speak(utterance);
+            }
+        </script>
+        
+    </main>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
